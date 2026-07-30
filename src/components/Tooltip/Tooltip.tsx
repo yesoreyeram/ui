@@ -1,0 +1,2 @@
+import type { ReactNode } from 'react';
+export function Tooltip({ content, children }: { content: ReactNode; children: ReactNode }) { return <span className="group relative inline-flex"><span className="rounded-sm">{children}</span><span role="tooltip" className="pointer-events-none absolute bottom-full left-1/2 z-[var(--z-popover)] mb-2 hidden -translate-x-1/2 whitespace-nowrap rounded-md bg-[hsl(var(--color-text))] px-2 py-1 text-xs text-[hsl(var(--color-bg))] shadow-md group-hover:block group-focus-within:block">{content}</span></span>; }

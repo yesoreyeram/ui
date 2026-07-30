@@ -1,0 +1,1 @@
+export const motion = { durations: { fast: '120ms', base: '180ms', slow: '240ms' }, easings: { standard: 'cubic-bezier(0.2, 0, 0, 1)', emphasized: 'cubic-bezier(0.2, 0, 0, 1.2)', decelerate: 'cubic-bezier(0, 0, 0.2, 1)' } } as const;

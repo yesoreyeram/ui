@@ -1,0 +1,1 @@
+export const shadows = { xs: '0 1px 2px hsl(215 30% 12% / 0.06)', sm: '0 1px 3px hsl(215 30% 12% / 0.10), 0 1px 2px hsl(215 30% 12% / 0.06)', md: '0 8px 18px hsl(215 30% 12% / 0.12)', lg: '0 14px 28px hsl(215 30% 12% / 0.14)', xl: '0 24px 52px hsl(215 30% 12% / 0.18)', focus: '0 0 0 3px hsl(27 90% 55% / 0.35)' } as const;

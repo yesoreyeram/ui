@@ -1,0 +1,4 @@
+import type { HTMLAttributes } from 'react';
+import { cn } from '../../lib';
+export function Progress({ value, className, ...props }: HTMLAttributes<HTMLDivElement> & { value: number }) { return <div role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={value} className={cn('h-2 overflow-hidden rounded-full bg-[hsl(var(--color-surface-subtle))]', className)} {...props}><div className="h-full rounded-full bg-primary transition-all" style={{ width: `${Math.max(0, Math.min(100, value))}%` }} /></div>; }
+export function Spinner({ label = 'Loading' }: { label?: string }) { return <span role="status" className="inline-flex items-center gap-2 text-sm text-muted"><span className="h-4 w-4 animate-spin rounded-full border-2 border-current border-t-transparent" /><span>{label}</span></span>; }

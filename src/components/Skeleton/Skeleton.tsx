@@ -1,0 +1,3 @@
+import type { HTMLAttributes } from 'react';
+import { cn } from '../../lib';
+export function Skeleton({ className, ...props }: HTMLAttributes<HTMLDivElement>) { return <div className={cn('animate-pulse rounded-md bg-[hsl(var(--color-surface-subtle))]', className)} {...props} />; }
